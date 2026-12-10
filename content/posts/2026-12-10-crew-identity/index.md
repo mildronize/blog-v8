@@ -2,7 +2,6 @@
 title = "typ-fleet ep1: ออกแบบตัวตนให้ AI agent ที่อยู่ร่วมกันอย่างปลอดภัย"
 description = "ออกแบบระบบตัวตน (identity) ให้ AI agent หลายตัวที่ทำงานอยู่บนเครื่องเดียวกัน ทำไมต้องทำ สร้างไปถึงไหนแล้ว และยังเหลือช่องไหนเปิดอยู่"
 date = "2026-12-10"
-draft = true
 
 [taxonomies]
 tags = [ "ai-agent", "security", "identity", "typ-fleet" ]
