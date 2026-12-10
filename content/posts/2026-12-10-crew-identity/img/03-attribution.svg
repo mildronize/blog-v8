@@ -1,0 +1,82 @@
+<svg class="blog-fig" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 476" width="760" height="476" role="img" aria-label="shipd ไล่จาก connection ที่เข้ามา ย้อนขึ้นไปหา pane ที่จดไว้ตอนปลุก crew">
+<style>
+  svg.blog-fig { --bg:#ffffff; --fg:#1f2328; --mute:#59636e; --line:#8c959f; --box:#f6f8fa; --boxline:#d0d7de; --ok:#1a7f37; --okbg:#dafbe1; --warn:#9a6700; --warnbg:#fff8c5; --bad:#cf222e; --badbg:#ffebe9; --acc:#0969da; --accbg:#ddf4ff; }
+  body.dark svg.blog-fig { --bg:#0d1117; --fg:#e6edf3; --mute:#9198a1; --line:#6e7681; --box:#161b22; --boxline:#3d444d; --ok:#3fb950; --okbg:#12261e; --warn:#d29922; --warnbg:#272115; --bad:#f85149; --badbg:#2d1214; --acc:#4493f8; --accbg:#121d2f; }
+  @media (prefers-color-scheme: dark) { svg.blog-fig:root { --bg:#0d1117; --fg:#e6edf3; --mute:#9198a1; --line:#6e7681; --box:#161b22; --boxline:#3d444d; --ok:#3fb950; --okbg:#12261e; --warn:#d29922; --warnbg:#272115; --bad:#f85149; --badbg:#2d1214; --acc:#4493f8; --accbg:#121d2f; } }
+  svg.blog-fig text { font-family: "Noto Sans Thai", "Sarabun", system-ui, -apple-system, "Segoe UI", sans-serif; fill: var(--fg); font-size: 14px; }
+  svg.blog-fig .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; font-size: 12px; }
+  svg.blog-fig .small { font-size: 12px; fill: var(--mute); }
+  svg.blog-fig .title { font-size: 16px; font-weight: 600; }
+  svg.blog-fig .b { font-weight: 600; }
+  svg.blog-fig .bg { fill: var(--bg); }
+  svg.blog-fig .box { fill: var(--box); stroke: var(--boxline); stroke-width: 1.5; }
+  svg.blog-fig .acc { fill: var(--accbg); stroke: var(--acc); stroke-width: 1.5; }
+  svg.blog-fig .ok { fill: var(--okbg); stroke: var(--ok); stroke-width: 1.5; }
+  svg.blog-fig .warn { fill: var(--warnbg); stroke: var(--warn); stroke-width: 1.5; }
+  svg.blog-fig .bad { fill: var(--badbg); stroke: var(--bad); stroke-width: 1.5; }
+  svg.blog-fig .ln { stroke: var(--line); stroke-width: 1.5; fill: none; }
+  svg.blog-fig .lnbad { stroke: var(--bad); stroke-width: 1.5; fill: none; stroke-dasharray: 5 4; }
+  svg.blog-fig .lnok { stroke: var(--ok); stroke-width: 1.8; fill: none; }
+  svg.blog-fig .tok { fill: var(--ok); }
+  svg.blog-fig .tbad { fill: var(--bad); }
+  svg.blog-fig .twarn { fill: var(--warn); }
+  svg.blog-fig .tacc { fill: var(--acc); }
+  svg.blog-fig .ahead { fill: var(--line); }
+  svg.blog-fig .aheadbad { fill: var(--bad); }
+  svg.blog-fig .aheadok { fill: var(--ok); }
+</style>
+<defs>
+  <marker id="f03-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ahead"/></marker>
+  <marker id="f03-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="aheadbad"/></marker>
+  <marker id="f03-ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="aheadok"/></marker>
+</defs>
+<rect class="bg" width="760" height="476" rx="10"/>
+<text x="24" y="34" class="title">ระบุตัวจาก process tree ไม่ใช่จากชื่อที่บอกมา</text>
+
+<!-- spawn record -->
+<rect x="24" y="60" width="268" height="84" rx="8" class="ok"/>
+<text x="40" y="84" class="b">spawn record</text>
+<text x="40" y="104" class="small">shipd จดเองตอนปลุก crew เก็บในไฟล์ 0600</text>
+<text x="40" y="128" class="mono">tiana → pid 4120, starttime 88123</text>
+
+<!-- process tree -->
+<text x="420" y="52" class="small">process tree ของ crew tiana</text>
+<rect x="420" y="60" width="220" height="56" rx="8" class="box"/>
+<text x="436" y="84" class="b">pane ใน tmux</text>
+<text x="436" y="104" class="mono">pid 4120 · starttime 88123</text>
+<rect x="440" y="140" width="200" height="44" rx="8" class="box"/>
+<text x="456" y="167" class="mono">claude · pid 4188</text>
+<rect x="460" y="208" width="180" height="44" rx="8" class="box"/>
+<text x="476" y="235" class="mono">bash · pid 5002</text>
+<rect x="480" y="276" width="160" height="44" rx="8" class="acc"/>
+<text x="496" y="303" class="mono">ship token · 5531</text>
+
+<path d="M450 116 V140 M470 184 V208 M490 252 V276" class="ln"/>
+
+<!-- ppid walk -->
+<path d="M650 298 C690 298 690 230 650 230" class="lnok" marker-end="url(#f03-ao)"/>
+<path d="M650 230 C690 230 690 162 650 162" class="lnok" marker-end="url(#f03-ao)"/>
+<path d="M650 162 C690 162 690 88 650 88" class="lnok" marker-end="url(#f03-ao)"/>
+<text x="698" y="200" class="small tok">ppid</text>
+<text x="698" y="216" class="small tok">ไล่ขึ้น</text>
+
+<path d="M418 88 H294" class="lnok" marker-end="url(#f03-ao)"/>
+<text x="304" y="80" class="small tok">pid กับ starttime</text>
+<text x="304" y="112" class="small tok">ตรงกัน → tiana</text>
+
+<!-- shipd lookup -->
+<rect x="24" y="200" width="330" height="150" rx="8" class="acc"/>
+<text x="40" y="226" class="b">shipd รับ connection</text>
+<text x="40" y="250" class="mono">peer 127.0.0.1:51874</text>
+<text x="40" y="276" class="small">1. ใน /proc/net/tcp → socket inode 99812</text>
+<text x="40" y="300" class="small">2. ใน /proc/*/fd → ผู้ถือคือ pid 5531</text>
+<text x="40" y="324" class="small">3. ไล่ ppid จนเจอ pane ที่จดไว้</text>
+<path d="M478 298 H356" class="ln" marker-end="url(#f03-a)"/>
+<text x="372" y="290" class="small">TCP loopback</text>
+
+<!-- rogue -->
+<rect x="24" y="378" width="712" height="80" rx="8" class="bad"/>
+<text x="40" y="404" class="b tbad">สิ่งที่ shipd ไม่เชื่อ</text>
+<text x="40" y="428" class="small">ชื่อ session ใน tmux · TYP_CREW_NAME · flag --from · pid ที่ถูกนำกลับมาใช้ แต่ starttime ไม่ตรง</text>
+<text x="40" y="444" class="small">ถ้าไล่แล้วไม่เจอ pane ที่จดไว้ คำตอบคือ unattributed แล้วปฏิเสธ</text>
+</svg>
