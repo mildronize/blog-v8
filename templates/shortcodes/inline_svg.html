@@ -1,0 +1,5 @@
+{#- Inline a colocated SVG so its CSS can follow the site's body.dark toggle.
+    Usage: {{ inline_svg(src="img/figure.svg") }}
+    Newlines are collapsed so blank lines in the SVG can't end the Markdown HTML block. -#}
+<figure class="blog-fig-wrap">{{ load_data(path=page.colocated_path ~ src, format="plain") | replace(from="
+", to=" ") | safe }}</figure>

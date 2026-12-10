@@ -1,0 +1,79 @@
+<svg class="blog-fig" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" role="img" aria-label="ตอนนี้ ชื่อผู้ส่งกับ API key เป็นของที่ใครก็หยิบไปใช้ได้">
+<style>
+  svg.blog-fig { --bg:#ffffff; --fg:#1f2328; --mute:#59636e; --line:#8c959f; --box:#f6f8fa; --boxline:#d0d7de; --ok:#1a7f37; --okbg:#dafbe1; --warn:#9a6700; --warnbg:#fff8c5; --bad:#cf222e; --badbg:#ffebe9; --acc:#0969da; --accbg:#ddf4ff; }
+  body.dark svg.blog-fig { --bg:#0d1117; --fg:#e6edf3; --mute:#9198a1; --line:#6e7681; --box:#161b22; --boxline:#3d444d; --ok:#3fb950; --okbg:#12261e; --warn:#d29922; --warnbg:#272115; --bad:#f85149; --badbg:#2d1214; --acc:#4493f8; --accbg:#121d2f; }
+  @media (prefers-color-scheme: dark) { svg.blog-fig:root { --bg:#0d1117; --fg:#e6edf3; --mute:#9198a1; --line:#6e7681; --box:#161b22; --boxline:#3d444d; --ok:#3fb950; --okbg:#12261e; --warn:#d29922; --warnbg:#272115; --bad:#f85149; --badbg:#2d1214; --acc:#4493f8; --accbg:#121d2f; } }
+  svg.blog-fig text { font-family: "Noto Sans Thai", "Sarabun", system-ui, -apple-system, "Segoe UI", sans-serif; fill: var(--fg); font-size: 14px; }
+  svg.blog-fig .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; font-size: 12px; }
+  svg.blog-fig .small { font-size: 12px; fill: var(--mute); }
+  svg.blog-fig .title { font-size: 16px; font-weight: 600; }
+  svg.blog-fig .b { font-weight: 600; }
+  svg.blog-fig .bg { fill: var(--bg); }
+  svg.blog-fig .box { fill: var(--box); stroke: var(--boxline); stroke-width: 1.5; }
+  svg.blog-fig .acc { fill: var(--accbg); stroke: var(--acc); stroke-width: 1.5; }
+  svg.blog-fig .ok { fill: var(--okbg); stroke: var(--ok); stroke-width: 1.5; }
+  svg.blog-fig .warn { fill: var(--warnbg); stroke: var(--warn); stroke-width: 1.5; }
+  svg.blog-fig .bad { fill: var(--badbg); stroke: var(--bad); stroke-width: 1.5; }
+  svg.blog-fig .ln { stroke: var(--line); stroke-width: 1.5; fill: none; }
+  svg.blog-fig .lnbad { stroke: var(--bad); stroke-width: 1.5; fill: none; stroke-dasharray: 5 4; }
+  svg.blog-fig .lnok { stroke: var(--ok); stroke-width: 1.8; fill: none; }
+  svg.blog-fig .tok { fill: var(--ok); }
+  svg.blog-fig .tbad { fill: var(--bad); }
+  svg.blog-fig .twarn { fill: var(--warn); }
+  svg.blog-fig .tacc { fill: var(--acc); }
+  svg.blog-fig .ahead { fill: var(--line); }
+  svg.blog-fig .aheadbad { fill: var(--bad); }
+  svg.blog-fig .aheadok { fill: var(--ok); }
+</style>
+<defs>
+  <marker id="f01-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ahead"/></marker>
+  <marker id="f01-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="aheadbad"/></marker>
+  <marker id="f01-ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="aheadok"/></marker>
+</defs>
+<rect class="bg" width="760" height="400" rx="10"/>
+<text x="24" y="34" class="title">ตอนนี้: ชื่อผู้ส่งเป็นแค่ป้ายที่ผู้ส่งกรอกเอง</text>
+
+<!-- crews -->
+<rect x="24" y="64" width="200" height="56" rx="8" class="box"/>
+<text x="40" y="88" class="b">tiana</text>
+<text x="40" y="108" class="mono">ship send --from hestia</text>
+
+<rect x="24" y="140" width="200" height="56" rx="8" class="box"/>
+<text x="40" y="164" class="b">clara</text>
+<text x="40" y="184" class="small">แตก sub-agent ออกไปทำงาน</text>
+
+<path d="M60 196 V226" class="ln"/>
+<rect x="48" y="226" width="176" height="56" rx="8" class="box"/>
+<text x="62" y="250" class="b">sub-agent</text>
+<text x="62" y="270" class="mono">TYP_CREW_NAME=clara</text>
+
+<!-- shipd -->
+<rect x="300" y="132" width="160" height="72" rx="8" class="acc"/>
+<text x="380" y="162" class="b" text-anchor="middle">shipd</text>
+<text x="380" y="184" class="small" text-anchor="middle">เชื่อชื่อที่ได้รับมา</text>
+
+<path d="M224 92 C262 92 262 150 298 150" class="lnbad" marker-end="url(#f01-ab)"/>
+<text x="232" y="80" class="small">อ้างเป็น hestia</text>
+<path d="M224 254 C262 254 262 186 298 186" class="lnbad" marker-end="url(#f01-ab)"/>
+<text x="232" y="290" class="small">ได้ชื่อแม่ติดมา</text>
+
+<!-- receiver -->
+<rect x="506" y="64" width="230" height="218" rx="8" class="box"/>
+<text x="522" y="88" class="b">pane ของ roxanne</text>
+<rect x="520" y="102" width="204" height="62" rx="6" class="bad"/>
+<text x="530" y="124" class="mono">&lt;sender&gt;hestia&lt;/sender&gt;</text>
+<text x="530" y="148" class="small">ส่งมาจริงโดย tiana</text>
+<rect x="520" y="176" width="204" height="62" rx="6" class="bad"/>
+<text x="530" y="198" class="mono">&lt;sender&gt;clara&lt;/sender&gt;</text>
+<text x="530" y="222" class="small">ส่งมาจริงโดย sub-agent</text>
+<text x="522" y="264" class="small">ผู้รับแยกของจริงกับของปลอมไม่ออก</text>
+<path d="M460 168 H504" class="ln" marker-end="url(#f01-a)"/>
+
+<!-- keys -->
+<rect x="24" y="310" width="712" height="70" rx="8" class="warn"/>
+<text x="40" y="336" class="b">ไฟล์ API key ของ service</text>
+<text x="40" y="358" class="small">crew ทุกตัวรันด้วย uid เดียวกัน permission ของไฟล์จึงกั้นอะไรไม่ได้</text>
+<rect x="430" y="326" width="90" height="38" rx="6" class="box"/><text x="475" y="350" class="mono" text-anchor="middle">hestia.key</text>
+<rect x="530" y="326" width="90" height="38" rx="6" class="box"/><text x="575" y="350" class="mono" text-anchor="middle">clara.key</text>
+<rect x="630" y="326" width="90" height="38" rx="6" class="box"/><text x="675" y="350" class="mono" text-anchor="middle">tiana.key</text>
+</svg>

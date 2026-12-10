@@ -1,0 +1,86 @@
+<svg class="blog-fig" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 452" width="760" height="452" role="img" aria-label="crew หนึ่งตัวคือ Agent CLI ที่รันอยู่ใน pane ของ tmux ซึ่ง shipd เปิดให้ ทุกคำสั่งที่ crew รันผ่าน bash ที่ซ้อนอยู่ข้างใน">
+<style>
+  svg.blog-fig { --bg:#ffffff; --fg:#1f2328; --mute:#59636e; --line:#8c959f; --box:#f6f8fa; --boxline:#d0d7de; --ok:#1a7f37; --okbg:#dafbe1; --warn:#9a6700; --warnbg:#fff8c5; --bad:#cf222e; --badbg:#ffebe9; --acc:#0969da; --accbg:#ddf4ff; }
+  body.dark svg.blog-fig { --bg:#0d1117; --fg:#e6edf3; --mute:#9198a1; --line:#6e7681; --box:#161b22; --boxline:#3d444d; --ok:#3fb950; --okbg:#12261e; --warn:#d29922; --warnbg:#272115; --bad:#f85149; --badbg:#2d1214; --acc:#4493f8; --accbg:#121d2f; }
+  @media (prefers-color-scheme: dark) { svg.blog-fig:root { --bg:#0d1117; --fg:#e6edf3; --mute:#9198a1; --line:#6e7681; --box:#161b22; --boxline:#3d444d; --ok:#3fb950; --okbg:#12261e; --warn:#d29922; --warnbg:#272115; --bad:#f85149; --badbg:#2d1214; --acc:#4493f8; --accbg:#121d2f; } }
+  svg.blog-fig text { font-family: "Noto Sans Thai", "Sarabun", system-ui, -apple-system, "Segoe UI", sans-serif; fill: var(--fg); font-size: 14px; }
+  svg.blog-fig .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; font-size: 12px; }
+  svg.blog-fig .small { font-size: 12px; fill: var(--mute); }
+  svg.blog-fig .title { font-size: 16px; font-weight: 600; }
+  svg.blog-fig .b { font-weight: 600; }
+  svg.blog-fig .bg { fill: var(--bg); }
+  svg.blog-fig .box { fill: var(--box); stroke: var(--boxline); stroke-width: 1.5; }
+  svg.blog-fig .acc { fill: var(--accbg); stroke: var(--acc); stroke-width: 1.5; }
+  svg.blog-fig .ok { fill: var(--okbg); stroke: var(--ok); stroke-width: 1.5; }
+  svg.blog-fig .warn { fill: var(--warnbg); stroke: var(--warn); stroke-width: 1.5; }
+  svg.blog-fig .bad { fill: var(--badbg); stroke: var(--bad); stroke-width: 1.5; }
+  svg.blog-fig .ln { stroke: var(--line); stroke-width: 1.5; fill: none; }
+  svg.blog-fig .lnbad { stroke: var(--bad); stroke-width: 1.5; fill: none; stroke-dasharray: 5 4; }
+  svg.blog-fig .lnok { stroke: var(--ok); stroke-width: 1.8; fill: none; }
+  svg.blog-fig .tok { fill: var(--ok); }
+  svg.blog-fig .tbad { fill: var(--bad); }
+  svg.blog-fig .twarn { fill: var(--warn); }
+  svg.blog-fig .tacc { fill: var(--acc); }
+  svg.blog-fig .ahead { fill: var(--line); }
+  svg.blog-fig .aheadbad { fill: var(--bad); }
+  svg.blog-fig .aheadok { fill: var(--ok); }
+  svg.blog-fig .inner { fill: var(--bg); stroke: var(--boxline); stroke-width: 1.5; }
+  svg.blog-fig .frame { fill: none; stroke: var(--line); stroke-width: 1.5; stroke-dasharray: 6 4; }
+  svg.blog-fig .lnacc { stroke: var(--acc); stroke-width: 1.8; fill: none; }
+  svg.blog-fig .aheadacc { fill: var(--acc); }
+</style>
+<defs>
+  <marker id="fcl-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ahead"/></marker>
+  <marker id="fcl-ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="aheadacc"/></marker>
+</defs>
+<rect class="bg" width="760" height="452" rx="10"/>
+<text x="24" y="34" class="title">crew หนึ่งตัว คือ Agent CLI ที่ซ้อนอยู่ใน pane ของ tmux</text>
+
+<!-- ship -->
+<rect x="24" y="56" width="712" height="340" rx="10" class="frame"/>
+<text x="40" y="80" class="small b">ship · เครื่องหนึ่งเครื่อง</text>
+
+<!-- shipd -->
+<rect x="44" y="150" width="174" height="130" rx="8" class="acc"/>
+<text x="60" y="176" class="b">shipd</text>
+<text x="60" y="200" class="small">ปลุก / หยุด crew</text>
+<text x="60" y="222" class="small">ส่งข้อความเข้า pane</text>
+<text x="60" y="244" class="small">เก็บ log และ inbox</text>
+
+<!-- crew tiana -->
+<rect x="320" y="96" width="196" height="280" rx="8" class="box"/>
+<text x="336" y="120" class="b">pane ใน tmux</text>
+<text x="336" y="140" class="small">crew tiana</text>
+<rect x="334" y="154" width="168" height="208" rx="8" class="inner"/>
+<text x="350" y="178" class="b">Agent CLI</text>
+<text x="350" y="196" class="small">Claude Code, Codex, ...</text>
+<rect x="348" y="210" width="140" height="138" rx="8" class="box"/>
+<text x="364" y="234" class="b">bash</text>
+<text x="364" y="252" class="small">git, build, test, ...</text>
+<rect x="362" y="290" width="112" height="40" rx="8" class="acc"/>
+<text x="378" y="315" class="mono">ship send</text>
+
+<!-- crew hestia -->
+<rect x="528" y="96" width="196" height="280" rx="8" class="box"/>
+<text x="544" y="120" class="b">pane ใน tmux</text>
+<text x="544" y="140" class="small">crew hestia</text>
+<rect x="542" y="154" width="168" height="208" rx="8" class="inner"/>
+<text x="558" y="178" class="b">Agent CLI</text>
+<text x="558" y="196" class="small">Claude Code, Codex, ...</text>
+<rect x="556" y="210" width="140" height="138" rx="8" class="box"/>
+<text x="572" y="234" class="b">bash</text>
+<text x="572" y="252" class="small">git, build, test, ...</text>
+<rect x="570" y="290" width="112" height="40" rx="8" class="acc"/>
+<text x="586" y="315" class="mono">ship send</text>
+
+<!-- inbound: shipd opens pane, pastes messages -->
+<path d="M220 176 H318" class="ln" marker-end="url(#fcl-a)"/>
+<text x="228" y="166" class="small">ปลุก crew</text>
+<text x="228" y="194" class="small">วางข้อความ</text>
+
+<!-- outbound: ship send calls shipd -->
+<path d="M360 310 C300 310 280 262 220 262" class="lnacc" marker-end="url(#fcl-ac)"/>
+<text x="232" y="300" class="small tacc">เรียก shipd</text>
+
+<text x="24" y="424" class="small">crew ทุกตัวซ้อนกันแบบเดียวกัน ทุกคำสั่งที่ crew รันเกิดขึ้นในชั้นที่อยู่ใต้ pane ที่ shipd เปิดเอง</text>
+</svg>

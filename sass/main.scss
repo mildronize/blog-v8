@@ -1707,3 +1707,15 @@
     color: #6b7280; /* เทาอ่อน แบบ Medium */
     font-style: italic; /* ถ้าต้องการ style แบบไม่จริงจัง */
 }
+// Inlined post figures (shortcode inline_svg): colors come from the SVG's own
+// scoped vars, which switch on body.dark.
+.blog-fig-wrap {
+  margin: 1.5rem auto;
+}
+svg.blog-fig {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  border-radius: var(--img-border-radius);
+}

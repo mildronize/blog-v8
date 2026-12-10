@@ -1,0 +1,53 @@
+<svg class="blog-fig" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" role="img" aria-label="โครงเดียวกับระบบอื่น ต่างกันแค่ชื่อเรียก">
+<style>
+  svg.blog-fig { --bg:#ffffff; --fg:#1f2328; --mute:#59636e; --line:#8c959f; --box:#f6f8fa; --boxline:#d0d7de; --ok:#1a7f37; --okbg:#dafbe1; --warn:#9a6700; --warnbg:#fff8c5; --bad:#cf222e; --badbg:#ffebe9; --acc:#0969da; --accbg:#ddf4ff; }
+  body.dark svg.blog-fig { --bg:#0d1117; --fg:#e6edf3; --mute:#9198a1; --line:#6e7681; --box:#161b22; --boxline:#3d444d; --ok:#3fb950; --okbg:#12261e; --warn:#d29922; --warnbg:#272115; --bad:#f85149; --badbg:#2d1214; --acc:#4493f8; --accbg:#121d2f; }
+  @media (prefers-color-scheme: dark) { svg.blog-fig:root { --bg:#0d1117; --fg:#e6edf3; --mute:#9198a1; --line:#6e7681; --box:#161b22; --boxline:#3d444d; --ok:#3fb950; --okbg:#12261e; --warn:#d29922; --warnbg:#272115; --bad:#f85149; --badbg:#2d1214; --acc:#4493f8; --accbg:#121d2f; } }
+  svg.blog-fig text { font-family: "Noto Sans Thai", "Sarabun", system-ui, -apple-system, "Segoe UI", sans-serif; fill: var(--fg); font-size: 14px; }
+  svg.blog-fig .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; font-size: 12px; }
+  svg.blog-fig .small { font-size: 12px; fill: var(--mute); }
+  svg.blog-fig .title { font-size: 16px; font-weight: 600; }
+  svg.blog-fig .b { font-weight: 600; }
+  svg.blog-fig .bg { fill: var(--bg); }
+  svg.blog-fig .box { fill: var(--box); stroke: var(--boxline); stroke-width: 1.5; }
+  svg.blog-fig .acc { fill: var(--accbg); stroke: var(--acc); stroke-width: 1.5; }
+  svg.blog-fig .ok { fill: var(--okbg); stroke: var(--ok); stroke-width: 1.5; }
+  svg.blog-fig .warn { fill: var(--warnbg); stroke: var(--warn); stroke-width: 1.5; }
+  svg.blog-fig .bad { fill: var(--badbg); stroke: var(--bad); stroke-width: 1.5; }
+  svg.blog-fig .ln { stroke: var(--line); stroke-width: 1.5; fill: none; }
+  svg.blog-fig .lnbad { stroke: var(--bad); stroke-width: 1.5; fill: none; stroke-dasharray: 5 4; }
+  svg.blog-fig .lnok { stroke: var(--ok); stroke-width: 1.8; fill: none; }
+  svg.blog-fig .tok { fill: var(--ok); }
+  svg.blog-fig .tbad { fill: var(--bad); }
+  svg.blog-fig .twarn { fill: var(--warn); }
+  svg.blog-fig .tacc { fill: var(--acc); }
+  svg.blog-fig .ahead { fill: var(--line); }
+  svg.blog-fig .aheadbad { fill: var(--bad); }
+  svg.blog-fig .aheadok { fill: var(--ok); }
+</style>
+<defs>
+  <marker id="f00-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ahead"/></marker>
+  <marker id="f00-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="aheadbad"/></marker>
+  <marker id="f00-ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="aheadok"/></marker>
+</defs>
+<rect class="bg" width="760" height="380" rx="10"/>
+<text x="24" y="34" class="title">โครงเดียวกัน ต่างกันแค่ชื่อเรียก</text>
+<rect x="270" y="56" width="220" height="72" rx="8" class="box"/>
+<text x="286" y="86" class="small">คนอื่น</text><text x="346" y="86">คนสั่งงาน</text>
+<text x="286" y="112" class="small tacc b">เรา</text><text x="346" y="112" class="tacc b">operator</text>
+<rect x="270" y="168" width="220" height="72" rx="8" class="box"/>
+<text x="286" y="198" class="small">คนอื่น</text><text x="346" y="198">server ของ bot</text>
+<text x="286" y="224" class="small tacc b">เรา</text><text x="346" y="224" class="tacc b">shipd บน ship</text>
+<rect x="40" y="286" width="210" height="72" rx="8" class="box"/>
+<text x="56" y="316" class="small">คนอื่น</text><text x="116" y="316">bot</text>
+<text x="56" y="342" class="small tacc b">เรา</text><text x="116" y="342" class="tacc b">crew</text>
+<rect x="510" y="286" width="210" height="72" rx="8" class="box"/>
+<text x="526" y="316" class="small">คนอื่น</text><text x="586" y="316">bot</text>
+<text x="526" y="342" class="small tacc b">เรา</text><text x="586" y="342" class="tacc b">crew</text>
+<path d="M380 128 V166" class="ln" marker-end="url(#f00-a)"/>
+<path d="M320 240 C320 262 200 262 160 284" class="ln" marker-end="url(#f00-a)"/>
+<path d="M440 240 C440 262 560 262 600 284" class="ln" marker-end="url(#f00-a)"/>
+<path d="M252 322 H508" class="ln" stroke-dasharray="5 4" marker-start="url(#f00-a)" marker-end="url(#f00-a)"/>
+<text x="380" y="308" class="small" text-anchor="middle">คนอื่น: ส่งข้อความหากัน</text>
+<text x="380" y="346" class="small tacc b" text-anchor="middle">เรา: ship send</text>
+</svg>

@@ -1,0 +1,70 @@
+<svg class="blog-fig" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" role="img" aria-label="ขั้นตอนตั้งแต่ crew ขอ token จนถึง service ยอมรับ">
+<style>
+  svg.blog-fig { --bg:#ffffff; --fg:#1f2328; --mute:#59636e; --line:#8c959f; --box:#f6f8fa; --boxline:#d0d7de; --ok:#1a7f37; --okbg:#dafbe1; --warn:#9a6700; --warnbg:#fff8c5; --bad:#cf222e; --badbg:#ffebe9; --acc:#0969da; --accbg:#ddf4ff; }
+  body.dark svg.blog-fig { --bg:#0d1117; --fg:#e6edf3; --mute:#9198a1; --line:#6e7681; --box:#161b22; --boxline:#3d444d; --ok:#3fb950; --okbg:#12261e; --warn:#d29922; --warnbg:#272115; --bad:#f85149; --badbg:#2d1214; --acc:#4493f8; --accbg:#121d2f; }
+  @media (prefers-color-scheme: dark) { svg.blog-fig:root { --bg:#0d1117; --fg:#e6edf3; --mute:#9198a1; --line:#6e7681; --box:#161b22; --boxline:#3d444d; --ok:#3fb950; --okbg:#12261e; --warn:#d29922; --warnbg:#272115; --bad:#f85149; --badbg:#2d1214; --acc:#4493f8; --accbg:#121d2f; } }
+  svg.blog-fig text { font-family: "Noto Sans Thai", "Sarabun", system-ui, -apple-system, "Segoe UI", sans-serif; fill: var(--fg); font-size: 14px; }
+  svg.blog-fig .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; font-size: 12px; }
+  svg.blog-fig .small { font-size: 12px; fill: var(--mute); }
+  svg.blog-fig .title { font-size: 16px; font-weight: 600; }
+  svg.blog-fig .b { font-weight: 600; }
+  svg.blog-fig .bg { fill: var(--bg); }
+  svg.blog-fig .box { fill: var(--box); stroke: var(--boxline); stroke-width: 1.5; }
+  svg.blog-fig .acc { fill: var(--accbg); stroke: var(--acc); stroke-width: 1.5; }
+  svg.blog-fig .ok { fill: var(--okbg); stroke: var(--ok); stroke-width: 1.5; }
+  svg.blog-fig .warn { fill: var(--warnbg); stroke: var(--warn); stroke-width: 1.5; }
+  svg.blog-fig .bad { fill: var(--badbg); stroke: var(--bad); stroke-width: 1.5; }
+  svg.blog-fig .ln { stroke: var(--line); stroke-width: 1.5; fill: none; }
+  svg.blog-fig .lnbad { stroke: var(--bad); stroke-width: 1.5; fill: none; stroke-dasharray: 5 4; }
+  svg.blog-fig .lnok { stroke: var(--ok); stroke-width: 1.8; fill: none; }
+  svg.blog-fig .tok { fill: var(--ok); }
+  svg.blog-fig .tbad { fill: var(--bad); }
+  svg.blog-fig .twarn { fill: var(--warn); }
+  svg.blog-fig .tacc { fill: var(--acc); }
+  svg.blog-fig .ahead { fill: var(--line); }
+  svg.blog-fig .aheadbad { fill: var(--bad); }
+  svg.blog-fig .aheadok { fill: var(--ok); }
+</style>
+<defs>
+  <marker id="f04-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ahead"/></marker>
+  <marker id="f04-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="aheadbad"/></marker>
+  <marker id="f04-ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="aheadok"/></marker>
+</defs>
+<rect class="bg" width="760" height="440" rx="10"/>
+<text x="24" y="34" class="title">crew ขอ token แล้ว service ตรวจได้เอง โดยไม่ต้องมี secret ร่วมกัน</text>
+
+<!-- lanes -->
+<rect x="24" y="56" width="200" height="40" rx="8" class="box"/><text x="124" y="81" class="b" text-anchor="middle">crew (tiana)</text>
+<rect x="280" y="56" width="200" height="40" rx="8" class="acc"/><text x="380" y="81" class="b" text-anchor="middle">shipd</text>
+<rect x="536" y="56" width="200" height="40" rx="8" class="box"/><text x="636" y="81" class="b" text-anchor="middle">service</text>
+<path d="M124 96 V376 M380 96 V376 M636 96 V376" class="ln" stroke-dasharray="3 5"/>
+
+<!-- 1 -->
+<path d="M124 128 H376" class="ln" marker-end="url(#f04-a)"/>
+<text x="136" y="120" class="mono">ship token --aud tasks…</text>
+<!-- 2 checks -->
+<rect x="300" y="142" width="160" height="96" rx="6" class="box"/>
+<text x="312" y="164" class="small">loopback เท่านั้น</text>
+<text x="312" y="184" class="small">ไม่มี header ของ proxy</text>
+<text x="312" y="204" class="small">aud อยู่ใน allowlist</text>
+<text x="312" y="224" class="small">ระบุตัวจาก process</text>
+<!-- 3 token back -->
+<path d="M376 262 H128" class="lnok" marker-end="url(#f04-ao)"/>
+<text x="144" y="254" class="small tok">JWT ลงนามด้วย private key</text>
+<rect x="136" y="270" width="236" height="44" rx="6" class="ok"/>
+<text x="148" y="290" class="mono">sub ship-a:tiana</text>
+<text x="148" y="306" class="mono">exp +10 นาที</text>
+
+<!-- 4 call service -->
+<path d="M124 340 H632" class="ln" marker-end="url(#f04-a)"/>
+<text x="400" y="332" class="mono">Authorization: Bearer …</text>
+<!-- 5 jwks -->
+<path d="M632 368 H384" class="ln" marker-end="url(#f04-a)"/>
+<text x="400" y="362" class="small">ขอ public key (JWKS) มาตรวจลายเซ็น</text>
+<!-- 6 service checks -->
+<rect x="552" y="378" width="184" height="50" rx="6" class="box"/>
+<text x="562" y="398" class="small">iss อยู่ใน allowlist · aud ตรง</text>
+<text x="562" y="418" class="small">หาผู้ใช้ด้วยคู่ (iss, sub)</text>
+<text x="24" y="398" class="small">private key อยู่ที่ shipd ตัวเดียว</text>
+<text x="24" y="418" class="small">service ตรวจได้ แต่ออก token เองไม่ได้</text>
+</svg>

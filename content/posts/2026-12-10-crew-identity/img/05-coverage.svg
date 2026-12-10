@@ -1,0 +1,75 @@
+<svg class="blog-fig" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" width="760" height="470" role="img" aria-label="ความเสี่ยงแต่ละข้อ ปิดแล้ว ปิดบางส่วน หรือยังเปิดอยู่">
+<style>
+  svg.blog-fig { --bg:#ffffff; --fg:#1f2328; --mute:#59636e; --line:#8c959f; --box:#f6f8fa; --boxline:#d0d7de; --ok:#1a7f37; --okbg:#dafbe1; --warn:#9a6700; --warnbg:#fff8c5; --bad:#cf222e; --badbg:#ffebe9; --acc:#0969da; --accbg:#ddf4ff; }
+  body.dark svg.blog-fig { --bg:#0d1117; --fg:#e6edf3; --mute:#9198a1; --line:#6e7681; --box:#161b22; --boxline:#3d444d; --ok:#3fb950; --okbg:#12261e; --warn:#d29922; --warnbg:#272115; --bad:#f85149; --badbg:#2d1214; --acc:#4493f8; --accbg:#121d2f; }
+  @media (prefers-color-scheme: dark) { svg.blog-fig:root { --bg:#0d1117; --fg:#e6edf3; --mute:#9198a1; --line:#6e7681; --box:#161b22; --boxline:#3d444d; --ok:#3fb950; --okbg:#12261e; --warn:#d29922; --warnbg:#272115; --bad:#f85149; --badbg:#2d1214; --acc:#4493f8; --accbg:#121d2f; } }
+  svg.blog-fig text { font-family: "Noto Sans Thai", "Sarabun", system-ui, -apple-system, "Segoe UI", sans-serif; fill: var(--fg); font-size: 14px; }
+  svg.blog-fig .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; font-size: 12px; }
+  svg.blog-fig .small { font-size: 12px; fill: var(--mute); }
+  svg.blog-fig .title { font-size: 16px; font-weight: 600; }
+  svg.blog-fig .b { font-weight: 600; }
+  svg.blog-fig .bg { fill: var(--bg); }
+  svg.blog-fig .box { fill: var(--box); stroke: var(--boxline); stroke-width: 1.5; }
+  svg.blog-fig .acc { fill: var(--accbg); stroke: var(--acc); stroke-width: 1.5; }
+  svg.blog-fig .ok { fill: var(--okbg); stroke: var(--ok); stroke-width: 1.5; }
+  svg.blog-fig .warn { fill: var(--warnbg); stroke: var(--warn); stroke-width: 1.5; }
+  svg.blog-fig .bad { fill: var(--badbg); stroke: var(--bad); stroke-width: 1.5; }
+  svg.blog-fig .ln { stroke: var(--line); stroke-width: 1.5; fill: none; }
+  svg.blog-fig .lnbad { stroke: var(--bad); stroke-width: 1.5; fill: none; stroke-dasharray: 5 4; }
+  svg.blog-fig .lnok { stroke: var(--ok); stroke-width: 1.8; fill: none; }
+  svg.blog-fig .tok { fill: var(--ok); }
+  svg.blog-fig .tbad { fill: var(--bad); }
+  svg.blog-fig .twarn { fill: var(--warn); }
+  svg.blog-fig .tacc { fill: var(--acc); }
+  svg.blog-fig .ahead { fill: var(--line); }
+  svg.blog-fig .aheadbad { fill: var(--bad); }
+  svg.blog-fig .aheadok { fill: var(--ok); }
+</style>
+<defs>
+  <marker id="f05-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ahead"/></marker>
+  <marker id="f05-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="aheadbad"/></marker>
+  <marker id="f05-ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="aheadok"/></marker>
+</defs>
+<rect class="bg" width="760" height="470" rx="10"/>
+<text x="24" y="34" class="title">ความเสี่ยงแต่ละข้อตอนนี้อยู่ตรงไหน</text>
+<rect x="24" y="60" width="712" height="34" rx="6" class="box"/>
+<text x="38" y="82">sub-agent ได้ตัวตนของ crew ตัวแม่</text>
+<text x="400" y="82" class="small">token มาจาก process ไม่ใช่ env</text>
+<rect x="626" y="65" width="100" height="24" rx="12" class="ok"/><text x="676" y="82" class="b tok" text-anchor="middle" style="font-size:12px">ปิดแล้ว</text>
+<rect x="24" y="100" width="712" height="34" rx="6" class="box"/>
+<text x="38" y="122">ใส่ชื่อผิด หรือตั้ง flag ผิด</text>
+<text x="400" y="122" class="small">shipd ไม่รับชื่อจากผู้เรียก</text>
+<rect x="626" y="105" width="100" height="24" rx="12" class="ok"/><text x="676" y="122" class="b tok" text-anchor="middle" style="font-size:12px">ปิดแล้ว</text>
+<rect x="24" y="140" width="712" height="34" rx="6" class="box"/>
+<text x="38" y="162">ไม่รู้ว่าใครเป็นคนเรียก service</text>
+<text x="400" y="162" class="small">sub บอก crew และ ship</text>
+<rect x="626" y="145" width="100" height="24" rx="12" class="ok"/><text x="676" y="162" class="b tok" text-anchor="middle" style="font-size:12px">ปิดแล้ว</text>
+<rect x="24" y="180" width="712" height="34" rx="6" class="box"/>
+<text x="38" y="202">key หลุดแล้วใช้ได้ไม่มีกำหนด</text>
+<text x="400" y="202" class="small">อายุ 10 นาที ใช้ได้ service เดียว</text>
+<rect x="626" y="185" width="100" height="24" rx="12" class="ok"/><text x="676" y="202" class="b tok" text-anchor="middle" style="font-size:12px">ปิดแล้ว</text>
+<rect x="24" y="220" width="712" height="34" rx="6" class="box"/>
+<text x="38" y="242">crew ตั้งใจอ่าน signing key ของ shipd</text>
+<text x="400" y="242" class="small">รอแยก uid</text>
+<rect x="626" y="225" width="100" height="24" rx="12" class="warn"/><text x="676" y="242" class="b twarn" text-anchor="middle" style="font-size:12px">บางส่วน</text>
+<rect x="24" y="260" width="712" height="34" rx="6" class="box"/>
+<text x="38" y="282">API key แบบเดิมยังใช้ได้</text>
+<text x="400" y="282" class="small">ใช้คู่กันไปจนย้ายครบ</text>
+<rect x="626" y="265" width="100" height="24" rx="12" class="warn"/><text x="676" y="282" class="b twarn" text-anchor="middle" style="font-size:12px">บางส่วน</text>
+<rect x="24" y="300" width="712" height="34" rx="6" class="box"/>
+<text x="38" y="322">ป้าย &lt;sender&gt; ในข้อความระหว่าง crew</text>
+<text x="400" y="322" class="small">ship send ยังไม่ผ่านการระบุตัว</text>
+<rect x="626" y="305" width="100" height="24" rx="12" class="bad"/><text x="676" y="322" class="b tbad" text-anchor="middle" style="font-size:12px">ยังเปิด</text>
+<rect x="24" y="340" width="712" height="34" rx="6" class="box"/>
+<text x="38" y="362">crew ไหนก็สั่ง crew อื่นได้เท่ากัน</text>
+<text x="400" y="362" class="small">รอชั้นสิทธิ์ตามบทบาท</text>
+<rect x="626" y="345" width="100" height="24" rx="12" class="bad"/><text x="676" y="362" class="b tbad" text-anchor="middle" style="font-size:12px">ยังเปิด</text>
+<rect x="24" y="380" width="712" height="34" rx="6" class="box"/>
+<text x="38" y="402">ตัวตนของ crew เมื่อเรียกข้าม ship</text>
+<text x="400" y="402" class="small">ปลายทางรู้แค่ ship ต้นทาง</text>
+<rect x="626" y="385" width="100" height="24" rx="12" class="bad"/><text x="676" y="402" class="b tbad" text-anchor="middle" style="font-size:12px">ยังเปิด</text>
+<rect x="24" y="420" width="712" height="34" rx="6" class="box"/>
+<text x="38" y="442">prompt injection</text>
+<text x="400" y="442" class="small">ผู้ส่งตัวจริงก็ส่งต่อคำสั่งแฝงได้</text>
+<rect x="626" y="425" width="100" height="24" rx="12" class="box"/><text x="676" y="442" class="b small" text-anchor="middle" style="font-size:12px">นอกขอบเขต</text>
+</svg>
