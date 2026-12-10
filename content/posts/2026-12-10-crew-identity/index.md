@@ -7,7 +7,11 @@ draft = true
 [taxonomies]
 tags = [ "ai-agent", "security", "identity", "typ-fleet" ]
 categories = [ "AI" ]
+
+[extra]
+id = "qpenjq3"
 +++
+
 
 {% note(header="Series typ-fleet") %}
 - EP 1: ออกแบบตัวตนให้ AI agent ที่อยู่ร่วมกันอย่างปลอดภัย (บทความนี้)
