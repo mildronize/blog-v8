@@ -6,7 +6,11 @@ date = "2026-12-26"
 [taxonomies]
 tags = [ "ai-agent", "claude-code", "chief", "year-in-review" ]
 categories = [ "AI" ]
+
+[extra]
+id = "71gwpfq"
 +++
+
 
 {% note(header="Series ปี 2026 ที่ AI เปลี่ยนวิธีทำงานของผมไปตลอดกาล") %}
 - ตอนที่ 1 เอาการตัดสินใจออกจากหัว (บทความนี้)
