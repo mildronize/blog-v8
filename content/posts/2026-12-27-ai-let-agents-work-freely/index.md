@@ -7,7 +7,10 @@ date = "2026-12-27"
 tags = [ "ai-agent", "claude-code", "typ-fleet", "year-in-review" ]
 categories = [ "AI" ]
 
+[extra]
+id = "bkp0ctp"
 +++
+
 
 {% note(header="Series ปี 2026 ที่ AI เปลี่ยนวิธีทำงานของผมไปตลอดกาล") %}
 - [ตอนที่ 1 เอาการตัดสินใจออกจากหัว](@/posts/2026-12-26-2026-ai-changed-how-i-work/index.md)
